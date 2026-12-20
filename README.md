@@ -145,3 +145,7 @@ shooter/
 **开发进度追踪**: 查看 [ROADMAP.md](ROADMAP.md)  
 **当前版本**: v0.2.0-alpha  
 **最后更新**: 2025-10-27
+
+---
+
+> **License notice (2026-12-20):** this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE). It supersedes earlier license statements in this README. Third-party components keep their original licenses. Upstream license: https://github.com/the-shop/mitnc
